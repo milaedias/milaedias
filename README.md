@@ -53,15 +53,6 @@ Projetos práticos, estudos de caso e experimentos aplicados à engenharia, aná
 
 ---
 
-### 📊 Estatísticas no GitHub
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=milaedias&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=milaedias&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-
----
-
 ### 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camilaedias)
