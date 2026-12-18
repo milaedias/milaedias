@@ -44,6 +44,12 @@ Atualmente, direciono meus estudos e projetos para a área de Dados, aprofundand
 
 Projetos práticos, estudos de caso e experimentos aplicados à engenharia, análise e visualização de dados.
 
+**Projeto em destaque:**
+* 📊 **[NimbusTech Service Desk Analytics](https://github.com/milaedias/nimbustech-service-desk-analytics)** — Dashboard em **Power BI** para análise operacional, qualidade (QA) e satisfação do cliente (CSAT), com modelagem Star Schema, tabela `_MEDIDAS` em DAX e [dicionário completo de medidas](https://github.com/milaedias/nimbustech-service-desk-analytics/blob/main/MEDIDAS_DAX.md).  
+  🔗 [Dashboard interativo](https://app.powerbi.com/view?r=eyJrIjoiMWQ1MDNkN2EtOGVjOC00YmNlLTkxMmYtNTAzNmUxMjM4NjYwIiwidCI6IjE4MzRiYzA1LWU2ZDYtNDcwYy1hMmE1LWNjN2M5NjQ2ZDFkNCJ9)
+
+[![NimbusTech Service Desk Analytics](https://raw.githubusercontent.com/milaedias/nimbustech-service-desk-analytics/main/images/visao_geral.png)](https://github.com/milaedias/nimbustech-service-desk-analytics)
+
 **Em desenvolvimento:**
 * 📊 **Dashboard de Indicadores:** Modelagem e visualização interativa de KPIs utilizando **Power BI**.
 * 🐍 **Análise Exploratória (EDA):** Limpeza, tratamento e extração de insights com **Python e Pandas**.
